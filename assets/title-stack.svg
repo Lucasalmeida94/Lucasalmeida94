@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 44" width="840" height="44" role="img" aria-label="Stack">
+  <title>Stack</title>
+  <defs>
+    <linearGradient id="l" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="840" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f472b6"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1680 0" dur="10s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="f" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="m"><rect width="840" height="44" fill="url(#f)"/></mask>
+  </defs>
+  <text x="2" y="29" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, Menlo, 'Liberation Mono', monospace" font-size="13" fill="#8b5cf6">03</text>
+  <text x="30" y="30" font-family="'Segoe UI', Inter, system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="url(#l)">Stack</text>
+  <rect x="0" y="41" width="840" height="2" rx="1" fill="url(#l)" mask="url(#m)"/>
+</svg>

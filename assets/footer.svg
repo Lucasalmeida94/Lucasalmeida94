@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 130" width="840" height="130" role="img" aria-label="Obrigado pela visita">
+  <title>Obrigado pela visita</title>
+  <defs>
+    <linearGradient id="w1" x1="0" x2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0" x2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <clipPath id="fc"><rect width="840" height="130" rx="18"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, Menlo, 'Liberation Mono', monospace; }
+  </style>
+  <g clip-path="url(#fc)">
+    <rect width="840" height="130" fill="#0a0e17"/>
+    <text x="420" y="40" text-anchor="middle" font-size="13" letter-spacing="2" fill="#8b98a9">OBRIGADO PELA VISITA</text>
+    <text x="420" y="62" text-anchor="middle" font-size="11.5" fill="#4d5b70">feito à mão em SVG · sem widgets de terceiros</text>
+    <g opacity="0.35">
+      <path fill="url(#w2)" d="M0 95 Q105 65 210 95 T420 95 T630 95 T840 95 T1050 95 T1260 95 T1470 95 T1680 95 V130 H0 Z">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-420 0" dur="9s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g opacity="0.5">
+      <path fill="url(#w1)" d="M0 105 Q105 82 210 105 T420 105 T630 105 T840 105 T1050 105 T1260 105 T1470 105 T1680 105 V130 H0 Z">
+        <animateTransform attributeName="transform" type="translate" from="-420 0" to="0 0" dur="13s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g opacity="0.9">
+      <path fill="#111a2b" d="M0 116 Q105 102 210 116 T420 116 T630 116 T840 116 T1050 116 T1260 116 T1470 116 T1680 116 V130 H0 Z">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-420 0" dur="6s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="838.5" height="128.5" rx="17.5" fill="none" stroke="#1f2a3d" stroke-width="1.5"/>
+</svg>
